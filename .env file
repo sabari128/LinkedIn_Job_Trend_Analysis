@@ -1,0 +1,9 @@
+# LinkedIn API credentials (if using official API)
+# LINKEDIN_CLIENT_ID=your_client_id
+# LINKEDIN_CLIENT_SECRET=your_client_secret
+# LINKEDIN_ACCESS_TOKEN=your_access_token
+
+# Scraping configuration
+REQUEST_DELAY=2
+MAX_RETRIES=3
+USER_AGENT=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36

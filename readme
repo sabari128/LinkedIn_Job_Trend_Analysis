@@ -1,0 +1,33 @@
+# JobTrend India - LinkedIn Job Market Analyzer 🇮🇳
+
+A beautiful, interactive platform for analyzing LinkedIn job market trends across India with realistic sample data.
+
+## 🚀 Features
+
+### 🎨 Beautiful UI
+- Modern, responsive design with Indian tricolor theme
+- Interactive visualizations with Plotly
+- Custom CSS with gradient effects and animations
+- Professional dashboard layout
+
+### 📊 Comprehensive Analysis
+- **Market Overview**: Job distribution by role, company, industry
+- **Skills Heatmap**: Visualize skill demands across roles
+- **Geographic Analysis**: State & city-wise job distribution
+- **Salary Trends**: Compensation analysis across experience levels
+- **Job Listings**: Realistic job cards with filtering
+- **Personalized Insights**: Career recommendations based on your profile
+
+### 🇮🇳 India-Focused
+- Coverage of 10+ Indian states
+- 30+ major Indian cities
+- Indian salary ranges (LPA format)
+- Indian companies and industries
+- Localized job roles and skills
+
+## 🛠️ Installation
+
+1. **Clone or download the project**
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
